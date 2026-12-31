@@ -300,6 +300,8 @@ export function createClient({
   }
   return async function call(action, data = {}, workflow) {
     if (!/^[a-z_]+$/.test(action)) fail("操作名无效。");
+    if (process.env.PINE_NO_ACCOUNT === "1")
+      fail("Account access disabled by PINE_NO_ACCOUNT. Local validation is available.");
     let session = store.read();
     if (action === "logout") {
       if (session) await revoke(session);
