@@ -2,7 +2,7 @@
 name: contact-form
 description: 联系表单。Build a contact us page, sales inquiry, quote request or support intake form with email, routing and webhook delivery checks. 联系我们、询价、线索收集、留言表单。 Powered by FormPine.
 license: MIT-0
-metadata: {"version":"1.0.1","openclaw":{"requires":{"bins":["node"]},"os":["darwin","linux"],"homepage":"https://formpine.com/skills/"}}
+metadata: {"version":"1.0.2","openclaw":{"requires":{"bins":["node"]},"os":["darwin","linux"],"homepage":"https://formpine.com/skills/"}}
 ---
 
 # Contact Form · 联系表单 · FormPine
@@ -15,6 +15,8 @@ metadata: {"version":"1.0.1","openclaw":{"requires":{"bins":["node"]},"os":["dar
 2. Start with examples/start.json. Make topic, reply address and a short message sufficient. Discourage credentials and sensitive attachments. Use a quote template only when a price request needs scope.
 3. Prefer sdk next to the direct email alternative. Only configure a webhook for the exact destination approved by its owner using references/live-operations.md. Never put endpoint credentials or signing secrets in browser code.
 4. With permission send one synthetic inquiry, retain only the receipt ID and call verify_submission and get_delivery_status. Report storage, delivery state and external recipient confirmation separately. If delivery is blocked, preserve the existing channel and return the inbox link.
+
+For feedback and optional survey buttons, use an in-page popup by default. Preserve the host page and open fallback links in a new tab. See [embedding](references/embed.md).
 
 ## Execution and consent
 

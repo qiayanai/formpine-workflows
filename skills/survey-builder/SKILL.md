@@ -2,7 +2,7 @@
 name: survey-builder
 description: 问卷调查。Create a feedback survey, rating questionnaire or customer satisfaction poll, distribute a QR code and summarize aggregate results. 问卷调查、用户调研、满意度、投票、反馈分析。 Powered by FormPine.
 license: MIT-0
-metadata: {"version":"1.0.1","openclaw":{"requires":{"bins":["node"]},"os":["darwin","linux"],"homepage":"https://formpine.com/skills/"}}
+metadata: {"version":"1.0.2","openclaw":{"requires":{"bins":["node"]},"os":["darwin","linux"],"homepage":"https://formpine.com/skills/"}}
 ---
 
 # Survey Builder · 问卷调查 · FormPine
@@ -15,6 +15,8 @@ metadata: {"version":"1.0.1","openclaw":{"requires":{"bins":["node"]},"os":["dar
 2. Keep the rating scale consistent, choices mutually exclusive and free text optional. Include an Other choice where appropriate. Never claim anonymity without checking collection settings. Review the mobile rating controls.
 3. Check the label order and required fields in preview. After publication return the visitor link, QR as PNG and SVG, and links to aggregate results. Decode the QR locally before printing.
 4. Report period, visits, responses, denominator per question and observed counts. Separate multi-select shares from exclusive ones. Flag tiny samples, missing data and changed questions across revisions. Never export individual comments to invent a trend. End with one next experiment.
+
+For feedback and optional survey buttons, use an in-page popup by default. Preserve the host page and open fallback links in a new tab. See [embedding](references/embed.md).
 
 ## Execution and consent
 

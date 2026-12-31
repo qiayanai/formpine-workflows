@@ -2,7 +2,7 @@
 name: waitlist-form
 description: 预约报名表。Create a beta waitlist, coming soon email capture or early access signup on a landing page. 内测申请、候补名单、产品预约、早鸟登记。 Powered by FormPine.
 license: MIT-0
-metadata: {"version":"1.0.1","openclaw":{"requires":{"bins":["node"]},"os":["darwin","linux"],"homepage":"https://formpine.com/skills/"}}
+metadata: {"version":"1.0.2","openclaw":{"requires":{"bins":["node"]},"os":["darwin","linux"],"homepage":"https://formpine.com/skills/"}}
 ---
 
 # Waitlist Form · 预约报名表 · FormPine
@@ -15,6 +15,8 @@ metadata: {"version":"1.0.1","openclaw":{"requires":{"bins":["node"]},"os":["dar
 2. Start with examples/start.json. Keep one required email and one optional segmentation question. Remove the segment if the owner has no use for it. Add separate, optional marketing permission only if requested. Show copy, destination and fields.
 3. For a hero button prefer popup. For a dedicated /beta section prefer sdk. Keep a direct signup link and the keyboard focus return. Do not replace unrelated buttons or submit twice.
 4. After approval for a test signup, check a single receipt and report actual verified signups using get_form_stats. A successful submission is not proof of a sent invitation. Return the visitor link, QR, workspace and a mobile screenshot when available.
+
+For feedback and optional survey buttons, use an in-page popup by default. Preserve the host page and open fallback links in a new tab. See [embedding](references/embed.md).
 
 ## Execution and consent
 
